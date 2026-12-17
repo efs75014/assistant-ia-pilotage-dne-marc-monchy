@@ -1,6 +1,7 @@
 {
-  "ok": true,
-  "attempt_at": "2026-12-16T16:12:12.320687+00:00",
-  "mode": "Collecte API exécutée",
-  "scheduler": "Non déployé dans ce livrable"
+  "ok": false,
+  "attempt_at": "2026-12-17T11:50:18.384862+00:00",
+  "error": "Doublon de date production",
+  "mode": "Dernier résultat valide conservé",
+  "scheduler": "Vérifier le journal"
 }
