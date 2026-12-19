@@ -1,24 +1,25 @@
 {
-  "generated_at": "2026-12-16T16:12:12.320638+00:00",
-  "collected_at": "2026-12-16T16:12:11.414246+00:00",
-  "production_date": "2026-12-16",
+  "generated_at": "2026-12-19T10:55:46.733720+00:00",
+  "collected_at": "2026-12-19T10:55:46.054061+00:00",
+  "production_date": "2026-12-19",
   "production_start": "2026-06-23",
-  "analysis_date": "2026-12-10",
+  "analysis_date": "2026-12-17",
   "weekly": {
     "current": {
+      "start": "2026-12-10",
+      "end": "2026-12-17",
+      "median": 0.6877791362408164,
+      "threshold": 0.3438895681204082,
+      "reason": null,
+      "territories": 32
+    },
+    "previous": {
       "start": "2026-12-03",
       "end": "2026-12-10",
       "median": 0.834647650542778,
       "threshold": 0.417323825271389,
       "reason": null,
       "territories": 32
-    },
-    "previous": {
-      "start": "2026-11-26",
-      "end": "2026-12-03",
-      "median": null,
-      "threshold": null,
-      "reason": "Une ou plusieurs académies sont non calculables"
     },
     "rule": {
       "anchor_date": "2026-10-01",
@@ -62,8 +63,8 @@
     }
   },
   "source_dates": {
-    "production": "2026-12-16T03:09:04.138000+00:00",
-    "beta": "2026-12-16T03:00:05.883000+00:00"
+    "production": "2026-12-19T03:09:03.869000+00:00",
+    "beta": "2026-12-19T03:00:06.693000+00:00"
   },
   "rows": [
     {
@@ -83,14 +84,14 @@
       "latitude": 44.1027716697,
       "longitude": 5.79308891021,
       "beta_registrations": 59,
-      "intensity": 1.279022403258656,
+      "intensity": 0.9489835059455313,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 1.279022403258656,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1263,
-      "production_messages": 24330,
+      "production_users": 1344,
+      "production_messages": 25567,
       "history": [
         {
           "date": "2026-06-23",
@@ -775,6 +776,24 @@
           "users": 1338,
           "messages": 25328,
           "intensity": 0.9501738122827347
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1344,
+          "messages": 25567,
+          "intensity": 0.9489835059455313
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1354,
+          "messages": 25740,
+          "intensity": 0.8919939577039275
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1357,
+          "messages": 25832,
+          "intensity": 0.8482344102178813
         }
       ]
     },
@@ -795,14 +814,14 @@
       "latitude": 49.6427724137,
       "longitude": 2.80766630448,
       "beta_registrations": 49,
-      "intensity": 0.5871330418488445,
+      "intensity": 0.44646098003629764,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.5871330418488445,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1620,
-      "production_messages": 17159,
+      "production_users": 1686,
+      "production_messages": 17897,
       "history": [
         {
           "date": "2026-06-23",
@@ -1487,6 +1506,24 @@
           "users": 1678,
           "messages": 17807,
           "intensity": 0.4753499695678637
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1686,
+          "messages": 17897,
+          "intensity": 0.44646098003629764
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1698,
+          "messages": 18021,
+          "intensity": 0.4457759137207909
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1703,
+          "messages": 18094,
+          "intensity": 0.41438763376932225
         }
       ]
     },
@@ -1507,14 +1544,14 @@
       "latitude": 47.2079483667,
       "longitude": 6.08808604316,
       "beta_registrations": 39,
-      "intensity": 0.9544198895027625,
+      "intensity": 0.6785243741765481,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.9544198895027625,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 740,
-      "production_messages": 15452,
+      "production_users": 778,
+      "production_messages": 15967,
       "history": [
         {
           "date": "2026-06-23",
@@ -2199,6 +2236,24 @@
           "users": 775,
           "messages": 15911,
           "intensity": 0.6878727634194831
+        },
+        {
+          "date": "2026-12-17",
+          "users": 778,
+          "messages": 15967,
+          "intensity": 0.6785243741765481
+        },
+        {
+          "date": "2026-12-18",
+          "users": 779,
+          "messages": 15998,
+          "intensity": 0.6087524493794906
+        },
+        {
+          "date": "2026-12-19",
+          "users": 781,
+          "messages": 16066,
+          "intensity": 0.5983127839065542
         }
       ]
     },
@@ -2219,14 +2274,14 @@
       "latitude": 44.3550072937,
       "longitude": -0.228081890016,
       "beta_registrations": 125,
-      "intensity": 0.8190279214064116,
+      "intensity": 0.7459910198845414,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.8190279214064116,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1500,
-      "production_messages": 24933,
+      "production_users": 1618,
+      "production_messages": 26096,
       "history": [
         {
           "date": "2026-06-23",
@@ -2911,6 +2966,24 @@
           "users": 1605,
           "messages": 25959,
           "intensity": 0.8023369036027264
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1618,
+          "messages": 26096,
+          "intensity": 0.7459910198845414
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1631,
+          "messages": 26239,
+          "intensity": 0.6451814768460575
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1636,
+          "messages": 26357,
+          "intensity": 0.6315132605304212
         }
       ]
     },
@@ -2931,14 +3004,14 @@
       "latitude": 45.6561689979,
       "longitude": 3.17706350247,
       "beta_registrations": 11,
-      "intensity": 0.7286821705426356,
+      "intensity": 0.6970338983050848,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.7286821705426356,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 461,
-      "production_messages": 7371,
+      "production_users": 483,
+      "production_messages": 7700,
       "history": [
         {
           "date": "2026-06-23",
@@ -3623,6 +3696,24 @@
           "users": 474,
           "messages": 7675,
           "intensity": 0.7009646302250804
+        },
+        {
+          "date": "2026-12-17",
+          "users": 483,
+          "messages": 7700,
+          "intensity": 0.6970338983050848
+        },
+        {
+          "date": "2026-12-18",
+          "users": 491,
+          "messages": 7738,
+          "intensity": 0.6569037656903766
+        },
+        {
+          "date": "2026-12-19",
+          "users": 495,
+          "messages": 7778,
+          "intensity": 0.6416666666666667
         }
       ]
     },
@@ -3643,14 +3734,14 @@
       "latitude": 42.1510421023,
       "longitude": 9.10637122189,
       "beta_registrations": 44,
-      "intensity": 1.2258064516129032,
+      "intensity": 0.9777777777777777,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 1.2258064516129032,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 111,
-      "production_messages": 3359,
+      "production_users": 114,
+      "production_messages": 3469,
       "history": [
         {
           "date": "2026-06-23",
@@ -4335,6 +4426,24 @@
           "users": 114,
           "messages": 3455,
           "intensity": 1.1071428571428572
+        },
+        {
+          "date": "2026-12-17",
+          "users": 114,
+          "messages": 3469,
+          "intensity": 0.9777777777777777
+        },
+        {
+          "date": "2026-12-18",
+          "users": 114,
+          "messages": 3503,
+          "intensity": 1.2035398230088497
+        },
+        {
+          "date": "2026-12-19",
+          "users": 114,
+          "messages": 3529,
+          "intensity": 1.336283185840708
         }
       ]
     },
@@ -4355,14 +4464,14 @@
       "latitude": 48.6440215658,
       "longitude": 2.89937994538,
       "beta_registrations": 50,
-      "intensity": 0.9926311226701344,
+      "intensity": 0.8124746861077359,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.9926311226701344,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1186,
-      "production_messages": 21944,
+      "production_users": 1283,
+      "production_messages": 22947,
       "history": [
         {
           "date": "2026-06-23",
@@ -5047,6 +5156,24 @@
           "users": 1275,
           "messages": 22847,
           "intensity": 0.9086460032626428
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1283,
+          "messages": 22947,
+          "intensity": 0.8124746861077359
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1293,
+          "messages": 23030,
+          "intensity": 0.7065390749601276
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1299,
+          "messages": 23139,
+          "intensity": 0.6564223798266351
         }
       ]
     },
@@ -5067,14 +5194,14 @@
       "latitude": 47.2478306944,
       "longitude": 4.14937923191,
       "beta_registrations": 39,
-      "intensity": 0.6767554479418886,
+      "intensity": 0.5707736389684813,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.6767554479418886,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 851,
-      "production_messages": 12225,
+      "production_users": 894,
+      "production_messages": 12723,
       "history": [
         {
           "date": "2026-06-23",
@@ -5759,6 +5886,24 @@
           "users": 889,
           "messages": 12635,
           "intensity": 0.5673021374927787
+        },
+        {
+          "date": "2026-12-17",
+          "users": 894,
+          "messages": 12723,
+          "intensity": 0.5707736389684813
+        },
+        {
+          "date": "2026-12-18",
+          "users": 903,
+          "messages": 12805,
+          "intensity": 0.5685279187817259
+        },
+        {
+          "date": "2026-12-19",
+          "users": 908,
+          "messages": 12872,
+          "intensity": 0.5715889949466592
         }
       ]
     },
@@ -5779,14 +5924,14 @@
       "latitude": 45.2201521806,
       "longitude": 5.59670490137,
       "beta_registrations": 33,
-      "intensity": 0.8767123287671232,
+      "intensity": 0.8421052631578947,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.8767123287671232,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 865,
-      "production_messages": 15540,
+      "production_users": 921,
+      "production_messages": 16292,
       "history": [
         {
           "date": "2026-06-23",
@@ -6471,6 +6616,24 @@
           "users": 915,
           "messages": 16172,
           "intensity": 0.8371830985915493
+        },
+        {
+          "date": "2026-12-17",
+          "users": 921,
+          "messages": 16292,
+          "intensity": 0.8421052631578947
+        },
+        {
+          "date": "2026-12-18",
+          "users": 931,
+          "messages": 16381,
+          "intensity": 0.7665002773155851
+        },
+        {
+          "date": "2026-12-19",
+          "users": 934,
+          "messages": 16442,
+          "intensity": 0.7325645249862712
         }
       ]
     },
@@ -6491,14 +6654,14 @@
       "latitude": 16.1976016408,
       "longitude": -61.5398945904,
       "beta_registrations": 6,
-      "intensity": 0.5889830508474576,
+      "intensity": 0.5462012320328542,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.5889830508474576,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 238,
-      "production_messages": 2522,
+      "production_users": 249,
+      "production_messages": 2655,
       "history": [
         {
           "date": "2026-06-23",
@@ -7183,6 +7346,24 @@
           "users": 246,
           "messages": 2616,
           "intensity": 0.47619047619047616
+        },
+        {
+          "date": "2026-12-17",
+          "users": 249,
+          "messages": 2655,
+          "intensity": 0.5462012320328542
+        },
+        {
+          "date": "2026-12-18",
+          "users": 251,
+          "messages": 2683,
+          "intensity": 0.573170731707317
+        },
+        {
+          "date": "2026-12-19",
+          "users": 251,
+          "messages": 2694,
+          "intensity": 0.5447154471544715
         }
       ]
     },
@@ -7203,14 +7384,14 @@
       "latitude": 3.9243178653,
       "longitude": -53.2385328464,
       "beta_registrations": 66,
-      "intensity": 0.5233644859813084,
+      "intensity": 0.48615384615384616,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.5233644859813084,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 162,
-      "production_messages": 6183,
+      "production_users": 163,
+      "production_messages": 6262,
       "history": [
         {
           "date": "2026-06-23",
@@ -7895,6 +8076,24 @@
           "users": 162,
           "messages": 6248,
           "intensity": 0.4506172839506173
+        },
+        {
+          "date": "2026-12-17",
+          "users": 163,
+          "messages": 6262,
+          "intensity": 0.48615384615384616
+        },
+        {
+          "date": "2026-12-18",
+          "users": 163,
+          "messages": 6270,
+          "intensity": 0.4430769230769231
+        },
+        {
+          "date": "2026-12-19",
+          "users": 163,
+          "messages": 6278,
+          "intensity": 0.39384615384615385
         }
       ]
     },
@@ -7915,14 +8114,14 @@
       "latitude": -21.1332104688,
       "longitude": 55.5325439455,
       "beta_registrations": 58,
-      "intensity": 0.9961832061068703,
+      "intensity": 0.8095238095238095,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.9961832061068703,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 807,
-      "production_messages": 22135,
+      "production_users": 831,
+      "production_messages": 22798,
       "history": [
         {
           "date": "2026-06-23",
@@ -8607,6 +8806,24 @@
           "users": 830,
           "messages": 22737,
           "intensity": 0.9226044226044227
+        },
+        {
+          "date": "2026-12-17",
+          "users": 831,
+          "messages": 22798,
+          "intensity": 0.8095238095238095
+        },
+        {
+          "date": "2026-12-18",
+          "users": 834,
+          "messages": 22900,
+          "intensity": 0.7115968427443837
+        },
+        {
+          "date": "2026-12-19",
+          "users": 834,
+          "messages": 23028,
+          "intensity": 0.7460701330108828
         }
       ]
     },
@@ -8627,14 +8844,14 @@
       "latitude": 50.4727275341,
       "longitude": 2.71472301366,
       "beta_registrations": 75,
-      "intensity": 0.7282641623750379,
+      "intensity": 0.6477111174296275,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.7282641623750379,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1698,
-      "production_messages": 23823,
+      "production_users": 1819,
+      "production_messages": 24962,
       "history": [
         {
           "date": "2026-06-23",
@@ -9319,6 +9536,24 @@
           "users": 1807,
           "messages": 24806,
           "intensity": 0.6863532110091743
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1819,
+          "messages": 24962,
+          "intensity": 0.6477111174296275
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1836,
+          "messages": 25156,
+          "intensity": 0.6162011173184357
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1843,
+          "messages": 25276,
+          "intensity": 0.5883333333333334
         }
       ]
     },
@@ -9339,14 +9574,14 @@
       "latitude": 45.7740996265,
       "longitude": 1.71417488108,
       "beta_registrations": 34,
-      "intensity": 0.5969125214408233,
+      "intensity": 0.4738562091503268,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.5969125214408233,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 299,
-      "production_messages": 4666,
+      "production_users": 313,
+      "production_messages": 4811,
       "history": [
         {
           "date": "2026-06-23",
@@ -10031,6 +10266,24 @@
           "users": 305,
           "messages": 4772,
           "intensity": 0.3814262023217247
+        },
+        {
+          "date": "2026-12-17",
+          "users": 313,
+          "messages": 4811,
+          "intensity": 0.4738562091503268
+        },
+        {
+          "date": "2026-12-18",
+          "users": 314,
+          "messages": 4826,
+          "intensity": 0.495114006514658
+        },
+        {
+          "date": "2026-12-19",
+          "users": 318,
+          "messages": 4852,
+          "intensity": 0.4919093851132686
         }
       ]
     },
@@ -10051,14 +10304,14 @@
       "latitude": 45.9174746186,
       "longitude": 4.77279452124,
       "beta_registrations": 29,
-      "intensity": 1.4116923076923078,
+      "intensity": 0.9860664523043944,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 1.4116923076923078,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 881,
-      "production_messages": 12850,
+      "production_users": 985,
+      "production_messages": 13770,
       "history": [
         {
           "date": "2026-06-23",
@@ -10743,6 +10996,24 @@
           "users": 975,
           "messages": 13696,
           "intensity": 1.1587040087863811
+        },
+        {
+          "date": "2026-12-17",
+          "users": 985,
+          "messages": 13770,
+          "intensity": 0.9860664523043944
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1003,
+          "messages": 13898,
+          "intensity": 0.870244919228765
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1012,
+          "messages": 14003,
+          "intensity": 0.8848735157459989
         }
       ]
     },
@@ -10763,14 +11034,14 @@
       "latitude": 14.653390441,
       "longitude": -61.0188616632,
       "beta_registrations": 35,
-      "intensity": 1.3509544787077827,
+      "intensity": 1.1897289586305277,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 1.3509544787077827,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 348,
-      "production_messages": 9570,
+      "production_users": 353,
+      "production_messages": 9987,
       "history": [
         {
           "date": "2026-06-23",
@@ -11455,6 +11726,24 @@
           "users": 353,
           "messages": 9906,
           "intensity": 1.1041369472182596
+        },
+        {
+          "date": "2026-12-17",
+          "users": 353,
+          "messages": 9987,
+          "intensity": 1.1897289586305277
+        },
+        {
+          "date": "2026-12-18",
+          "users": 354,
+          "messages": 10014,
+          "intensity": 0.8920454545454546
+        },
+        {
+          "date": "2026-12-19",
+          "users": 354,
+          "messages": 10041,
+          "intensity": 0.8198581560283688
         }
       ]
     },
@@ -11475,14 +11764,14 @@
       "latitude": -12.8200757555,
       "longitude": 45.1468435284,
       "beta_registrations": 30,
-      "intensity": 0.6862745098039216,
+      "intensity": 0.3022508038585209,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.6862745098039216,
+      "previous_intensity_reason": null,
+      "signal": "Sous le seuil cette semaine",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 155,
-      "production_messages": 3931,
+      "production_users": 156,
+      "production_messages": 3978,
       "history": [
         {
           "date": "2026-06-23",
@@ -12167,6 +12456,24 @@
           "users": 156,
           "messages": 3973,
           "intensity": 0.42443729903536975
+        },
+        {
+          "date": "2026-12-17",
+          "users": 156,
+          "messages": 3978,
+          "intensity": 0.3022508038585209
+        },
+        {
+          "date": "2026-12-18",
+          "users": 156,
+          "messages": 3978,
+          "intensity": 0.19292604501607716
+        },
+        {
+          "date": "2026-12-19",
+          "users": 156,
+          "messages": 3980,
+          "intensity": 0.1414790996784566
         }
       ]
     },
@@ -12187,14 +12494,14 @@
       "latitude": 43.5936344954,
       "longitude": 3.22567116111,
       "beta_registrations": 49,
-      "intensity": 0.7422600619195047,
+      "intensity": 0.5666542888971408,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.7422600619195047,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1315,
-      "production_messages": 20879,
+      "production_users": 1378,
+      "production_messages": 21642,
       "history": [
         {
           "date": "2026-06-23",
@@ -12879,6 +13186,24 @@
           "users": 1371,
           "messages": 21539,
           "intensity": 0.6167103784188834
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1378,
+          "messages": 21642,
+          "intensity": 0.5666542888971408
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1389,
+          "messages": 21770,
+          "intensity": 0.5413147264047007
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1391,
+          "messages": 21892,
+          "intensity": 0.5358187134502924
         }
       ]
     },
@@ -12899,14 +13224,14 @@
       "latitude": 48.7623743677,
       "longitude": 6.14180183082,
       "beta_registrations": 57,
-      "intensity": 0.6664619164619164,
+      "intensity": 0.5365283459964932,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.6664619164619164,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1656,
-      "production_messages": 20773,
+      "production_users": 1766,
+      "production_messages": 21691,
       "history": [
         {
           "date": "2026-06-23",
@@ -13591,6 +13916,24 @@
           "users": 1732,
           "messages": 21565,
           "intensity": 0.5532544378698225
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1766,
+          "messages": 21691,
+          "intensity": 0.5365283459964932
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1792,
+          "messages": 21898,
+          "intensity": 0.5587646554189305
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1801,
+          "messages": 22027,
+          "intensity": 0.5611142694712905
         }
       ]
     },
@@ -13611,14 +13954,14 @@
       "latitude": 47.477378106,
       "longitude": -0.817261646271,
       "beta_registrations": 37,
-      "intensity": 0.6757379108226921,
+      "intensity": 0.516193924763629,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.6757379108226921,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 2439,
-      "production_messages": 33842,
+      "production_users": 2532,
+      "production_messages": 35125,
       "history": [
         {
           "date": "2026-06-23",
@@ -14303,6 +14646,24 @@
           "users": 2516,
           "messages": 34969,
           "intensity": 0.5520032375556455
+        },
+        {
+          "date": "2026-12-17",
+          "users": 2532,
+          "messages": 35125,
+          "intensity": 0.516193924763629
+        },
+        {
+          "date": "2026-12-18",
+          "users": 2551,
+          "messages": 35422,
+          "intensity": 0.5409181636726547
+        },
+        {
+          "date": "2026-12-19",
+          "users": 2566,
+          "messages": 35604,
+          "intensity": 0.5418816990869393
         }
       ]
     },
@@ -14323,14 +14684,14 @@
       "latitude": 43.6491925857,
       "longitude": 6.60899772959,
       "beta_registrations": 44,
-      "intensity": 0.9806279225116901,
+      "intensity": 0.7381258023106547,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.9806279225116901,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 763,
-      "production_messages": 16804,
+      "production_users": 795,
+      "production_messages": 17379,
       "history": [
         {
           "date": "2026-06-23",
@@ -15015,6 +15376,24 @@
           "users": 791,
           "messages": 17258,
           "intensity": 0.684789644012945
+        },
+        {
+          "date": "2026-12-17",
+          "users": 795,
+          "messages": 17379,
+          "intensity": 0.7381258023106547
+        },
+        {
+          "date": "2026-12-18",
+          "users": 796,
+          "messages": 17438,
+          "intensity": 0.7079081632653061
+        },
+        {
+          "date": "2026-12-19",
+          "users": 799,
+          "messages": 17517,
+          "intensity": 0.7251908396946565
         }
       ]
     },
@@ -15035,14 +15414,14 @@
       "latitude": 49.1043075421,
       "longitude": -0.306234601792,
       "beta_registrations": 28,
-      "intensity": 1.223,
+      "intensity": 0.9569245020842982,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 1.223,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1044,
-      "production_messages": 20514,
+      "production_users": 1115,
+      "production_messages": 21547,
       "history": [
         {
           "date": "2026-06-23",
@@ -15727,6 +16106,24 @@
           "users": 1099,
           "messages": 21332,
           "intensity": 0.9450446218882105
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1115,
+          "messages": 21547,
+          "intensity": 0.9569245020842982
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1122,
+          "messages": 21706,
+          "intensity": 0.9472718936267767
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1125,
+          "messages": 21803,
+          "intensity": 0.9311445508435933
         }
       ]
     },
@@ -15747,14 +16144,14 @@
       "latitude": -22.275801,
       "longitude": 166.457993,
       "beta_registrations": 33,
-      "intensity": 0.9010526315789473,
+      "intensity": 1.2359081419624216,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.9010526315789473,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 238,
-      "production_messages": 6617,
+      "production_users": 241,
+      "production_messages": 6913,
       "history": [
         {
           "date": "2026-06-23",
@@ -16439,6 +16836,24 @@
           "users": 241,
           "messages": 6853,
           "intensity": 1.0939457202505218
+        },
+        {
+          "date": "2026-12-17",
+          "users": 241,
+          "messages": 6913,
+          "intensity": 1.2359081419624216
+        },
+        {
+          "date": "2026-12-18",
+          "users": 241,
+          "messages": 6947,
+          "intensity": 1.135135135135135
+        },
+        {
+          "date": "2026-12-19",
+          "users": 241,
+          "messages": 6957,
+          "intensity": 1.135135135135135
         }
       ]
     },
@@ -16459,14 +16874,14 @@
       "latitude": 47.4847816708,
       "longitude": 1.68440746153,
       "beta_registrations": 76,
-      "intensity": 0.8502673796791443,
+      "intensity": 0.5949579831932773,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.8502673796791443,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1163,
-      "production_messages": 24616,
+      "production_users": 1217,
+      "production_messages": 25324,
       "history": [
         {
           "date": "2026-06-23",
@@ -17151,6 +17566,24 @@
           "users": 1213,
           "messages": 25190,
           "intensity": 0.5716694772344013
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1217,
+          "messages": 25324,
+          "intensity": 0.5949579831932773
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1225,
+          "messages": 25413,
+          "intensity": 0.5896049896049896
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1233,
+          "messages": 25513,
+          "intensity": 0.600578273440727
         }
       ]
     },
@@ -17171,14 +17604,14 @@
       "latitude": 48.8566055719,
       "longitude": 2.34283924113,
       "beta_registrations": 61,
-      "intensity": 1.0367553865652726,
+      "intensity": 0.93007769145394,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 1.0367553865652726,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 429,
-      "production_messages": 8795,
+      "production_users": 472,
+      "production_messages": 9214,
       "history": [
         {
           "date": "2026-06-23",
@@ -17863,6 +18296,24 @@
           "users": 466,
           "messages": 9132,
           "intensity": 0.9024943310657596
+        },
+        {
+          "date": "2026-12-17",
+          "users": 472,
+          "messages": 9214,
+          "intensity": 0.93007769145394
+        },
+        {
+          "date": "2026-12-18",
+          "users": 479,
+          "messages": 9280,
+          "intensity": 0.9640914036996736
+        },
+        {
+          "date": "2026-12-19",
+          "users": 483,
+          "messages": 9324,
+          "intensity": 0.8629989212513485
         }
       ]
     },
@@ -17883,14 +18334,14 @@
       "latitude": 46.1627290592,
       "longitude": -0.0817422264449,
       "beta_registrations": 54,
-      "intensity": 0.7239896818572656,
+      "intensity": 0.5711934156378601,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.7239896818572656,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 591,
-      "production_messages": 8614,
+      "production_users": 624,
+      "production_messages": 8961,
       "history": [
         {
           "date": "2026-06-23",
@@ -18575,6 +19026,24 @@
           "users": 621,
           "messages": 8896,
           "intensity": 0.5695364238410596
+        },
+        {
+          "date": "2026-12-17",
+          "users": 624,
+          "messages": 8961,
+          "intensity": 0.5711934156378601
+        },
+        {
+          "date": "2026-12-18",
+          "users": 630,
+          "messages": 9045,
+          "intensity": 0.6199021207177814
+        },
+        {
+          "date": "2026-12-19",
+          "users": 633,
+          "messages": 9085,
+          "intensity": 0.6482534524776604
         }
       ]
     },
@@ -18595,14 +19064,14 @@
       "latitude": -17.53733,
       "longitude": -149.5665,
       "beta_registrations": 5,
-      "intensity": 0.9565217391304348,
+      "intensity": 0.525,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.9565217391304348,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 119,
-      "production_messages": 3152,
+      "production_users": 121,
+      "production_messages": 3215,
       "history": [
         {
           "date": "2026-06-23",
@@ -19287,6 +19756,24 @@
           "users": 121,
           "messages": 3202,
           "intensity": 0.5294117647058824
+        },
+        {
+          "date": "2026-12-17",
+          "users": 121,
+          "messages": 3215,
+          "intensity": 0.525
+        },
+        {
+          "date": "2026-12-18",
+          "users": 122,
+          "messages": 3219,
+          "intensity": 0.4214876033057851
+        },
+        {
+          "date": "2026-12-19",
+          "users": 122,
+          "messages": 3230,
+          "intensity": 0.37037037037037035
         }
       ]
     },
@@ -19307,14 +19794,14 @@
       "latitude": 48.7364499113,
       "longitude": 4.54141849207,
       "beta_registrations": 34,
-      "intensity": 0.5296551724137931,
+      "intensity": 0.5891783567134269,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.5296551724137931,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 732,
-      "production_messages": 16310,
+      "production_users": 765,
+      "production_messages": 16751,
       "history": [
         {
           "date": "2026-06-23",
@@ -19999,6 +20486,24 @@
           "users": 763,
           "messages": 16685,
           "intensity": 0.5742971887550201
+        },
+        {
+          "date": "2026-12-17",
+          "users": 765,
+          "messages": 16751,
+          "intensity": 0.5891783567134269
+        },
+        {
+          "date": "2026-12-18",
+          "users": 767,
+          "messages": 16800,
+          "intensity": 0.5349301397205589
+        },
+        {
+          "date": "2026-12-19",
+          "users": 770,
+          "messages": 16868,
+          "intensity": 0.5699138502319416
         }
       ]
     },
@@ -20019,14 +20524,14 @@
       "latitude": 48.1775728152,
       "longitude": -2.84277532963,
       "beta_registrations": 51,
-      "intensity": 0.7589120675996831,
+      "intensity": 0.7267267267267268,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.7589120675996831,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1944,
-      "production_messages": 29940,
+      "production_users": 2052,
+      "production_messages": 31392,
       "history": [
         {
           "date": "2026-06-23",
@@ -20711,6 +21216,24 @@
           "users": 2040,
           "messages": 31144,
           "intensity": 0.7186234817813765
+        },
+        {
+          "date": "2026-12-17",
+          "users": 2052,
+          "messages": 31392,
+          "intensity": 0.7267267267267268
+        },
+        {
+          "date": "2026-12-18",
+          "users": 2077,
+          "messages": 31668,
+          "intensity": 0.719389012071939
+        },
+        {
+          "date": "2026-12-19",
+          "users": 2087,
+          "messages": 31872,
+          "intensity": 0.7216090262447878
         }
       ]
     },
@@ -20731,14 +21254,14 @@
       "latitude": 48.3302742303,
       "longitude": 7.4352136095,
       "beta_registrations": 47,
-      "intensity": 0.9913444893248702,
+      "intensity": 0.9680289129830414,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.9913444893248702,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1761,
-      "production_messages": 34666,
+      "production_users": 1836,
+      "production_messages": 36407,
       "history": [
         {
           "date": "2026-06-23",
@@ -21423,6 +21946,24 @@
           "users": 1822,
           "messages": 36152,
           "intensity": 0.968592260235558
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1836,
+          "messages": 36407,
+          "intensity": 0.9680289129830414
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1842,
+          "messages": 36612,
+          "intensity": 0.9083379348426284
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1846,
+          "messages": 36788,
+          "intensity": 0.8767876787678768
         }
       ]
     },
@@ -21443,14 +21984,14 @@
       "latitude": 43.768602732,
       "longitude": 1.4874367317,
       "beta_registrations": 68,
-      "intensity": 0.7550731477111845,
+      "intensity": 0.47420814479638007,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 0.7550731477111845,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1080,
-      "production_messages": 15095,
+      "production_users": 1130,
+      "production_messages": 15619,
       "history": [
         {
           "date": "2026-06-23",
@@ -22135,6 +22676,24 @@
           "users": 1127,
           "messages": 15541,
           "intensity": 0.497955474784189
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1130,
+          "messages": 15619,
+          "intensity": 0.47420814479638007
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1137,
+          "messages": 15706,
+          "intensity": 0.43112701252236135
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1140,
+          "messages": 15751,
+          "intensity": 0.40480427046263345
         }
       ]
     },
@@ -22155,14 +22714,14 @@
       "latitude": 48.7816176128,
       "longitude": 2.05093098277,
       "beta_registrations": 135,
-      "intensity": 1.1986062717770034,
+      "intensity": 0.9005882352941177,
       "intensity_reason": null,
-      "previous_intensity": null,
-      "previous_intensity_reason": "Observation exacte à J ou J−7 absente",
-      "signal": "Non calculable",
+      "previous_intensity": 1.1986062717770034,
+      "previous_intensity_reason": null,
+      "signal": "Pas de signal persistant",
       "signal_context": "Signal statistique à contextualiser ; il ne mesure ni la qualité ni l’utilité des usages.",
-      "production_users": 1626,
-      "production_messages": 29543,
+      "production_users": 1774,
+      "production_messages": 31074,
       "history": [
         {
           "date": "2026-06-23",
@@ -22847,6 +23406,24 @@
           "users": 1749,
           "messages": 30803,
           "intensity": 0.8893515764425937
+        },
+        {
+          "date": "2026-12-17",
+          "users": 1774,
+          "messages": 31074,
+          "intensity": 0.9005882352941177
+        },
+        {
+          "date": "2026-12-18",
+          "users": 1793,
+          "messages": 31262,
+          "intensity": 0.8264129181084199
+        },
+        {
+          "date": "2026-12-19",
+          "users": 1801,
+          "messages": 31422,
+          "intensity": 0.8378766140602583
         }
       ]
     }
@@ -23535,10 +24112,28 @@
       "users": 31569,
       "messages": 536804,
       "intensity": 0.6871129872143287
+    },
+    {
+      "date": "2026-12-17",
+      "users": 31808,
+      "messages": 540135,
+      "intensity": 0.6877791362408164
+    },
+    {
+      "date": "2026-12-18",
+      "users": 32068,
+      "messages": 543366,
+      "intensity": 0.6325417987819195
+    },
+    {
+      "date": "2026-12-19",
+      "users": 32196,
+      "messages": 545914,
+      "intensity": 0.6365899635985439
     }
   ],
   "quality": {
-    "production_observations": 114,
+    "production_observations": 117,
     "beta_territories": 32,
     "missing_dates": [
       "2026-07-04",
@@ -23616,8 +24211,8 @@
       }
     ],
     "beta_total_registrations": 1561,
-    "production_users_32": 30085,
-    "production_messages_32": 518153,
+    "production_users_32": 31808,
+    "production_messages_32": 540135,
     "signals_persistent": 0
   },
   "interpretation": {
